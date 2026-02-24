@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt - Riteh Racing Team</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navigacija navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="logo.svg" alt="Riteh Racing Team Logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Početna</a></li>
+                    <li class="nav-item"><a class="nav-link" href="onama.html">O nama</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tim.html">Tim</a></li>
+                    <li class="nav-item"><a class="nav-link" href="odjeli.html">Odjeli</a></li>
+                    <li class="nav-item"><a class="nav-link" href="projekti.html">Projekti</a></li>
+                    <li class="nav-item"><a class="nav-link aktivno" href="kontakt.html">Kontakt</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="zaglavlje-stranice">
+        <div class="container">
+            <h1 class="display-5 fw-bold">Kontaktirajte nas</h1>
+            <p class="lead">Javite nam se i postanite dio tima</p>
+        </div>
+    </div>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <div class="kontakt-forma">
+                        <h3 class="mb-4">Pošaljite upit</h3>
+                        <form id="kontaktForma">
+                            <div class="mb-3">
+                                <label for="ime" class="form-label">Ime i prezime *</label>
+                                <input type="text" class="form-control" id="ime" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email *</label>
+                                <input type="email" class="form-control" id="email" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="odjel" class="form-label">Odjel</label>
+                                <select class="form-select" id="odjel">
+                                    <option>Elektronika i powertrain</option>
+                                    <option>Aerodinamika i kompoziti</option>
+                                    <option>Šasija i ovjes</option>
+                                    <option>Marketing i PR</option>
+                                    <option>IT</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label for="poruka" class="form-label">Poruka *</label>
+                                <textarea class="form-control" id="poruka" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="gumb gumb-crveni w-100">Pošalji poruku</button>
+                        </form>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="kontakt-info mb-4">
+                        <h3 class="mb-4">Kontakt informacije</h3>
+                        <div class="d-flex mb-3">
+                            <i class="bi bi-geo-alt-fill tekst-crveni fs-4 me-3"></i>
+                            <div><strong>Adresa:</strong><br>Vukovarska 58, 51000 Rijeka</div>
+                        </div>
+                        <div class="d-flex mb-3">
+                            <i class="bi bi-envelope-fill tekst-crveni fs-4 me-3"></i>
+                            <div><strong>Email:</strong><br>info@rrt.hr</div>
+                        </div>
+                        <div class="d-flex mb-3">
+                            <i class="bi bi-telephone-fill tekst-crveni fs-4 me-3"></i>
+                            <div><strong>Telefon:</strong><br>+358 99 392 4138</div>
+                        </div>
+                    </div>
+                    <div class="karta-omotac">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d701.7119841744778!2d14.446287569638036!3d45.32758566839575!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4764a125a0726a0f%3A0xebd4c18f463ed178!2sVukovarska%2058%2C%2051000%2C%20Rijeka!5e0!3m2!1shr!2shr!4v1740249456948!5m2!1shr!2shr" width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="podnozje">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <a href="index.html">
+                        <img src="logo.svg" alt="Logo" height="40" class="mb-2">
+                    </a>
+                    <p>&copy; 2026 Riteh Racing Team</p>
+                </div>
+                <div class="col-md-6 text-md-end drustvene-mreze">
+                    <a href="https://www.facebook.com/RitehRacingTeam/" target="_blank"><i class="bi bi-facebook"></i></a>
+                    <a href="https://www.instagram.com/ritehracingteam/" target="_blank"><i class="bi bi-instagram"></i></a>
+                    <a href="https://www.youtube.com/@ritehracingteam5240" target="_blank"><i class="bi bi-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.getElementById('kontaktForma').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Hvala na poruci! Javit ćemo vam se uskoro.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
